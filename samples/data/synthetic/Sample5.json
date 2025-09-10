@@ -1,0 +1,45 @@
+{
+  "problem_id": "PRB789456",
+  "title": "Login Authentication Failure in Contoso Portal",
+  "description": "Users are unable to log in to Contoso Portal. The system returns an authentication error, preventing access to the application.",
+  "status": "Resolved",
+  "priority": "Critical",
+  "impact": "High",
+  "category": "Software",
+  "reported_date": "2023-10-18",
+  "resolved_date": "2023-10-19",
+  "assigned_to": "Sarah Connor",
+  "reported_by": "David Wilson",
+  "root_cause": "Expired SSL certificate on the authentication server",
+  "workaround": "None available. Immediate resolution required.",
+  "resolution": "Renew and install the SSL certificate on the authentication server.",
+  "related_incidents": [
+    "INC456789",
+    "INC456790"
+  ],
+  "Scope": [ "product1", "product5" ],
+  "attachments": [
+    {
+      "file_name": "auth_error_logs.txt",
+      "file_url": "http://example.com/auth_error_logs.txt"
+    },
+    {
+      "file_name": "ssl_certificate_details.pdf",
+      "file_url": "http://example.com/ssl_certificate_details.pdf"
+    }
+  ],
+  "comments": [
+    {
+      "comment_id": "CMT011",
+      "comment_text": "SSL certificate expired, causing authentication failures.",
+      "commented_by": "Sarah Connor",
+      "commented_date": "2023-10-18"
+    },
+    {
+      "comment_id": "CMT012",
+      "comment_text": "SSL certificate renewed and installed. Issue resolved.",
+      "commented_by": "Sarah Connor",
+      "commented_date": "2023-10-19"
+    }
+  ]
+}

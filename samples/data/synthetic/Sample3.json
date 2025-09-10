@@ -1,0 +1,45 @@
+{
+  "problem_id": "PRB123789",
+  "title": "User Interface Lag in Adventure Works Dashboard",
+  "description": "Users are reporting significant lag and unresponsiveness when navigating the Adventure Works dashboard, impacting their ability to perform tasks efficiently.",
+  "status": "In Progress",
+  "priority": "Medium",
+  "impact": "Medium",
+  "category": "Software",
+  "reported_date": "2023-10-12",
+  "resolved_date": null,
+  "assigned_to": "Lisa Miller",
+  "reported_by": "Mike Davis",
+  "root_cause": "High memory usage due to inefficient front-end code",
+  "workaround": "Advise users to clear browser cache and use the application in incognito mode.",
+  "resolution": "Optimize front-end code and reduce memory footprint.",
+  "related_incidents": [
+    "INC234567",
+    "INC234568"
+  ],
+  "Scope": [ "product1", "product5" ],
+  "attachments": [
+    {
+      "file_name": "ui_performance_report.pdf",
+      "file_url": "http://example.com/ui_performance_report.pdf"
+    },
+    {
+      "file_name": "user_feedback.xlsx",
+      "file_url": "http://example.com/user_feedback.xlsx"
+    }
+  ],
+  "comments": [
+    {
+      "comment_id": "CMT007",
+      "comment_text": "Initial findings suggest high memory usage in the browser.",
+      "commented_by": "Lisa Miller",
+      "commented_date": "2023-10-12"
+    },
+    {
+      "comment_id": "CMT008",
+      "comment_text": "Temporary workaround communicated to users.",
+      "commented_by": "Lisa Miller",
+      "commented_date": "2023-10-12"
+    }
+  ]
+}

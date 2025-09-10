@@ -1,0 +1,45 @@
+{
+  "problem_id": "PRB456123",
+  "title": "Data Export Failure in Fabrikam Analytics",
+  "description": "Users are unable to export reports from Fabrikam Analytics. The export process fails with an error message indicating insufficient permissions.",
+  "status": "Open",
+  "priority": "High",
+  "impact": "High",
+  "category": "Software",
+  "reported_date": "2023-10-15",
+  "resolved_date": null,
+  "assigned_to": "Alex Johnson",
+  "reported_by": "Emily Brown",
+  "root_cause": "Incorrect permission settings in the export module",
+  "workaround": "Provide manual exports upon request.",
+  "resolution": "Update permission settings and test the export functionality.",
+  "related_incidents": [
+    "INC345678",
+    "INC345679"
+  ],
+  "Scope": [ "product4" ],
+  "attachments": [
+    {
+      "file_name": "export_error_logs.txt",
+      "file_url": "http://example.com/export_error_logs.txt"
+    },
+    {
+      "file_name": "user_permission_matrix.xlsx",
+      "file_url": "http://example.com/user_permission_matrix.xlsx"
+    }
+  ],
+  "comments": [
+    {
+      "comment_id": "CMT009",
+      "comment_text": "Identified incorrect permission settings as the root cause.",
+      "commented_by": "Alex Johnson",
+      "commented_date": "2023-10-15"
+    },
+    {
+      "comment_id": "CMT010",
+      "comment_text": "Manual export process in place as a temporary solution.",
+      "commented_by": "Alex Johnson",
+      "commented_date": "2023-10-15"
+    }
+  ]
+}

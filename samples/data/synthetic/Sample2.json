@@ -1,0 +1,45 @@
+{
+  "problem_id": "PRB654321",
+  "title": "Data Synchronization Issue in Tailspin Toys Platform",
+  "description": "Users are experiencing delays and errors in data synchronization between Tailspin Toys Platform and the central database. This is affecting data accuracy and reporting.",
+  "status": "Open",
+  "priority": "High",
+  "impact": "Medium",
+  "category": "Software",
+  "reported_date": "2023-10-10",
+  "resolved_date": null,
+  "assigned_to": "Robert Taylor",
+  "reported_by": "Jennifer White",
+  "root_cause": "Network latency and intermittent connectivity issues",
+  "workaround": "Manual data entry and verification until the issue is resolved.",
+  "resolution": "Implement a more robust synchronization mechanism and optimize network settings.",
+  "related_incidents": [
+    "INC123456",
+    "INC123457"
+  ],
+  "Scope": [ "product3", "product4" ],
+  "attachments": [
+    {
+      "file_name": "sync_error_logs.txt",
+      "file_url": "http://example.com/sync_error_logs.txt"
+    },
+    {
+      "file_name": "network_diagnostics.pdf",
+      "file_url": "http://example.com/network_diagnostics.pdf"
+    }
+  ],
+  "comments": [
+    {
+      "comment_id": "CMT005",
+      "comment_text": "Investigating network latency issues as a potential cause.",
+      "commented_by": "Robert Taylor",
+      "commented_date": "2023-10-10"
+    },
+    {
+      "comment_id": "CMT006",
+      "comment_text": "Temporary workaround in place to mitigate impact.",
+      "commented_by": "Robert Taylor",
+      "commented_date": "2023-10-10"
+    }
+  ]
+}
